@@ -2,7 +2,7 @@
 
 **Version:** 1.0
 **Date:** 2025-11-06
-**Architect:** Winston (BMad Architect Agent)
+**Architect:** Winston
 **Approved By:** Allan
 
 ---
